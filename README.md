@@ -16,12 +16,14 @@ My technical toolkit includes Python (Pandas, NumPy), Tkinter for UI development
 ![Github Stats 2](https://github-readme-stats-vercel.app/api/top-langs/?username=ravishankar2812)
 
 
-- 🔭 I’m currently working on **Data science Projects** 
+- 🔭 I’m currently working on **Data science & Machine Learning Projects** 
 - 🌱 I’m currently learning **Gen AI & Agentic AI**
 - 👯 I’m looking to collaborate on **Deep Learning**
 - 💬 Ask me about **Python , Statics , Visualization , SQL , Machine Learning , Deep Learning and NLP**
 - 📫 How to reach me: **datasciencewithravishankar@gmail.com**
+- 😄 Pronouns: **Pro-Active, Self-motivated, Focused, Hardworking & Perfectionist**
 - :relaxed: **Happy Learning**
+
 
 
 
